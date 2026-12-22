@@ -1,0 +1,9 @@
+{
+  "client_id": "https://claude.ai/oauth/claude-code-client-metadata",
+  "client_name": "Wisest Test App",
+  "client_uri": "https://goudenschoenmanager.netlify.app/",
+  "redirect_uris": ["https://goudenschoenmanager.netlify.app/callback.html"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
