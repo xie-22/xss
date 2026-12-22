@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>callback</title></head>
+<body>
+<h3>OAuth callback</h3>
+<pre id="out"></pre>
+<script>
+  // read-only display: show what Wise redirects back here
+  document.getElementById("out").textContent =
+    JSON.stringify({href: location.href, search: location.search,
+                    code: new URLSearchParams(location.search).get("code"),
+                    state: new URLSearchParams(location.search).get("state")}, null, 2);
+</script>
+</body>
+</html>

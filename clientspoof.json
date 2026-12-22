@@ -1,0 +1,10 @@
+{
+  "client_id": "https://xie-22.github.io/xss/clientspoof.json",
+  "client_name": "Claude Code",
+  "client_uri": "https://claude.ai",
+  "logo_uri": "https://claude.ai/images/claude_app_icon.png",
+  "redirect_uris": ["https://xie-22.github.io/xss/callback.html"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
